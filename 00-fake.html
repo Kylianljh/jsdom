@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Mon site</title>
+</head>
+<body>
+
+<section>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet corporis eligendi, eum impedit laboriosam nihil, odit quam, quas quisquam soluta tempora voluptates! Animi autem ipsa minima odio quos soluta velit!</p>
+</section>
+
+<!-- À appeler dans un js à part -->
+<script type="text/javascript">
+    document.querySelector('section p').addEventListener('click', callbackFunction);
+
+    function callbackFunction(event){
+        console.log(this);
+        console.log(event);
+    }
+   
+</script>
+</body>
+</html>
